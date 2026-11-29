@@ -200,16 +200,13 @@ Faisal, Shah; Ooi, Melanie  (2026), “A Proximal Near-Infrared Hyperspectral Im
 ### Paper Citation
 
 ```
-@INPROCEEDINGS{1571310702,
-  author={Faisal, Shah and Ooi, Melanie Po-Leen and Kuang, Ye Chow and Abeysekera, Sanush K. and Thawdar, Yaminn},
-  booktitle={2026 IEEE 12th International Conference on Smart Instrumentation, Measurement and Applications (ICSIMA)}, 
-  title={Near-Infrared Hyperspectral Imaging and Deep Learning for Semantic Segmentation of Cryptogams With Sparse Annotations}, 
+@inproceedings{faisal2026near,
+  title={Near-Infrared Hyperspectral Imaging and Deep Learning for Semantic Segmentation of Cryptogams With Sparse Annotations},
+  author={Faisal, Shah and Ooi, Melanie Po-Leen and Kuang, Ye Chow and Abeysekera, Sanush K and Thawdar, Yaminn},
+  booktitle={2026 IEEE 12th International Conference on Smart Instrumentation, Measurement and Applications (ICSIMA)},
+  pages={204--209},
   year={2026},
-  volume={},
-  number={},
-  pages={},
-  address={Kuching, Sarawak, Malaysia},
-  note= {Accepted for publication and presented, Paper ID: 1571310702}
+  organization={IEEE}
 }
 ```
 
