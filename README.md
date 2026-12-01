@@ -5,14 +5,14 @@ Research Group Website: https://hsi.eng.waikato.ac.nz/homehsi/
             
 The dataset was used in the conference paper:   
   
-**@inproceedings{faisal2026near,
+@inproceedings{faisal2026near,
   title={Near-Infrared Hyperspectral Imaging and Deep Learning for Semantic Segmentation of Cryptogams With Sparse Annotations},
   author={Faisal, Shah and Ooi, Melanie Po-Leen and Kuang, Ye Chow and Abeysekera, Sanush K and Thawdar, Yaminn},
   booktitle={2026 IEEE 12th International Conference on Smart Instrumentation, Measurement and Applications (ICSIMA)},
   pages={204--209},
   year={2026},
   organization={IEEE}
-}**  
+}
             
 --- 
    
